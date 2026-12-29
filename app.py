@@ -23,14 +23,18 @@ def fetch_history() -> list[dict]:
     resp.raise_for_status()
     return resp.json()
 
+BOT_URL = "https://t.me/DocuPulse"
 
 st.title("Riwayat Ringkasan")
 st.caption("Dashboard otomatis dari workflow n8n + Telegram + Supabase")
 
-col_refresh, _ = st.columns([1, 5])
+# Ganti blok tombol refresh lama dengan ini:
+col_refresh, col_bot, _ = st.columns([1.2, 1.8, 3])
 with col_refresh:
     if st.button("Refresh data", use_container_width=True):
         st.cache_data.clear()
+with col_bot:
+    st.link_button("Buka Bot Telegram", BOT_URL, use_container_width=True, type="primary")
 
 try:
     rows = fetch_history()
