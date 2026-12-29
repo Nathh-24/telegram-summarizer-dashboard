@@ -23,7 +23,7 @@ def fetch_history() -> list[dict]:
     resp.raise_for_status()
     return resp.json()
 
-BOT_URL = "https://t.me/DocuPulse"
+BOT_URL = "https://t.me/DocuPulse_bot"
 
 st.title("Riwayat Ringkasan")
 st.caption("Dashboard otomatis dari workflow n8n + Telegram + Supabase")
