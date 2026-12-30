@@ -3,7 +3,7 @@ import requests
 import streamlit as st
 
 st.set_page_config(
-    page_title="Telegram Summarizer — Riwayat Ringkasan",
+    page_title="DocuPulse",
     page_icon="📝",
     layout="wide",
 )
